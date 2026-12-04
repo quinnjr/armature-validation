@@ -9,6 +9,13 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](https://github.co
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-04
+
+### Changed
+
+- Raised the MSRV to Rust 1.100 (`rust-version = "1.100"`); the CI MSRV job now checks on 1.100.0.
+- Requires `armature-core` 0.14 and `armature-proc-macro` 0.8. This removes `chrono` (unmaintained, RUSTSEC-2026-0543) from the dependency graph, which reached it through `armature-core` 0.12 → `armature-log` 0.3.
+
 ## [0.8.0] - 2026-11-01
 
 Breaking: validators reject more input (see the entries marked breaking), error
