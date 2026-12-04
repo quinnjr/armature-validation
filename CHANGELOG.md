@@ -9,6 +9,10 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](https://github.co
 
 ## [Unreleased]
 
+### Changed
+
+- Raised the MSRV to Rust 1.100 (`rust-version = "1.100"`); the CI MSRV job now checks on 1.100.0.
+
 ## [0.8.0] - 2026-11-01
 
 Breaking: validators reject more input (see the entries marked breaking), error
