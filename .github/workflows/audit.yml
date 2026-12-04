@@ -46,7 +46,7 @@ jobs:
       # too), plus banned crates (native TLS) and non-crates.io sources.
       - run: cargo deny check advisories bans sources
       # Consumers on an older toolchain resolve older versions; audit the
-      # graph the MSRV-aware resolver picks for 1.94.1 as well.
+      # graph the MSRV-aware resolver picks for 1.100 as well.
       - run: cargo generate-lockfile
         env:
           CARGO_RESOLVER_INCOMPATIBLE_RUST_VERSIONS: fallback
